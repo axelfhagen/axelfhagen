@@ -42,10 +42,12 @@ I have an **MSc in Physics & Mathematics** (Industrial Mathematics) from NTNU wi
 
 | Project | Description |
 |---------|-------------|
-| [**stpetersburg-paradox**](https://github.com/axelfhagen/stpetersburg-paradox) | Simulating 10^13 coin flip games to see what an infinite expected value actually looks like |
+| [**ek80-seabed-detection**](https://github.com/axelfhagen/ek80-seabed-detection) | Master's thesis: U-Net seabed detection in echosounder data, with conformal uncertainty bands ([project page](https://axelfhagen.github.io/ek80-seabed-detection/)) |
+| [**stpetersburg-paradox**](https://github.com/axelfhagen/stpetersburg-paradox) | Simulating 10^13 coin flip games to see what an infinite expected value actually looks like ([play it](https://axelfhagen.github.io/stpetersburg-paradox/)) |
 | [**AIS-forecast**](https://github.com/axelfhagen/AIS-forecast) | Predicting where cargo ships go from AIS data (group project at NTNU) |
 | [**MedicalQuestionAnswering**](https://github.com/axelfhagen/MedicalQuestionAnswering) | Answering medical questions with retrieval + BERT and FLAN-T5 (Polimi NLP group project) |
-| [**cryptopunks-trait-decomposition**](https://github.com/axelfhagen/cryptopunks-trait-decomposition) | NMF from scratch that pulls hats, hair and pipes out of CryptoPunk images |
+| [**cryptopunks-trait-decomposition**](https://github.com/axelfhagen/cryptopunks-trait-decomposition) | NMF from scratch that pulls hats, hair and pipes out of CryptoPunk images ([project page](https://axelfhagen.github.io/cryptopunks-trait-decomposition/)) |
+| [**sinking-of-vasa**](https://github.com/axelfhagen/sinking-of-vasa) | Simulating how a ship rolls and capsizes with RK4, then tipping over the Vasa ([try it](https://axelfhagen.github.io/sinking-of-vasa/)) |
 | [**CNN-plant-health-classifier**](https://github.com/axelfhagen/CNN-plant-health-classifier) | CNN that classifies healthy vs unhealthy plants (Polimi course competition) |
 | [**LSTM-timeseries-forecasting**](https://github.com/axelfhagen/LSTM-timeseries-forecasting) | Time series forecasting using LSTM recurrent neural networks in TensorFlow (Polimi course competition) |
 | [**plog-social**](https://github.com/axelfhagen/plog-social) | Photo sharing app for friends, FastAPI + Next.js (work in progress) |
